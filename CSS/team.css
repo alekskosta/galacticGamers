@@ -1,0 +1,308 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0d020d;
+  font-family: "Revalia", sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: white;
+  height: 100vh;
+  scroll-behavior: smooth;
+}
+
+p {
+  font-family: "Montserrat", serif;
+  margin: 0;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+}
+
+a:hover,
+a:focus {
+  cursor: pointer;
+  color: #f2884b;
+}
+
+.nav-link.active,
+.orange-border {
+  border-bottom: 2px solid #f2884b;
+}
+
+.pink {
+  color: #f23da0;
+}
+
+.opacity {
+  opacity: 0.7;
+}
+
+nav,
+.nav-list,
+footer,
+.footer-flex,
+.rights {
+  display: flex;
+}
+
+footer,
+.footer-flex,
+.rights {
+  justify-content: center;
+  align-items: center;
+}
+
+/* === (Header) === */
+
+h1 {
+  border-bottom: 6px solid #f2884b;
+  border-radius: 40px;
+}
+
+nav {
+  justify-content: space-between;
+  gap: 20px;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+.nav-list {
+  gap: 20px;
+  font-size: 0.8rem;
+  padding: 10px;
+  border: 6px solid #73196d;
+  border-radius: 40px;
+}
+
+/* === (Main) === */
+
+main {
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.team-title {
+  text-align: center;
+  font-size: 3rem;
+}
+
+.flex-container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 20px;
+  padding: 40px;
+}
+.card-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 40px;
+  border: 6px solid #73196d;
+  padding: 40px;
+  gap: 40px;
+  box-shadow: #f23da0 0px 50px 100px -20px, #f23da0 0px 30px 60px -30px,
+    #f23da0 0px -2px 6px 0px inset;
+}
+
+.card-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.card-img {
+  width: 100%;
+  border-radius: 50%;
+}
+
+/* === (Footer) === */
+
+footer {
+  position: relative;
+  height: 50vh;
+  flex-direction: column;
+}
+
+.footer-flex {
+  gap: 150px;
+  width: 80%;
+  padding: 40px;
+  border-radius: 40px;
+  border: 6px solid #73196d;
+}
+
+.rights {
+  gap: 150px;
+  position: absolute;
+  bottom: 0;
+}
+
+/* ===================
+  ===(nettbrett) ================================================================== */
+
+@media (min-width: 760px) and (max-width: 1024px) {
+  body {
+    font-size: 0.9rem;
+  }
+
+  .button {
+    padding: 10px 20px;
+  }
+
+  h2 {
+    font-size: 1.8rem;
+    margin: 0;
+  }
+
+  /* === (Main-nettbrett) === */
+
+  main {
+    height: auto;
+  }
+
+  .team-title {
+    font-size: 2rem;
+  }
+
+  .flex-container {
+    flex-direction: column;
+  }
+
+  .card-container {
+    flex-direction: row;
+  }
+
+  .image-container {
+    flex: 1 0 30%;
+  }
+
+  .card-info {
+    flex: 1 0 70%;
+  }
+
+  /* === (Footer-nettbrett) === */
+
+  .footer-flex {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 15px;
+    width: 80%;
+    padding: 40px;
+  }
+}
+
+/* =======================
+  ====(Mobil)========================================================================== */
+
+@media (max-width: 759px) {
+  body {
+    font-size: 0.9rem;
+  }
+
+  .button {
+    padding: 10px 20px;
+  }
+
+  p,
+  .nav-list,
+  .footer-list {
+    font-size: 0.8rem;
+  }
+
+  /* === (Header-mobil) === */
+
+  nav {
+    flex-direction: column;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+    text-align: center;
+  }
+
+  /* === (Main-mobil) === */
+
+  main {
+    height: auto;
+  }
+
+  .team-title {
+    font-size: 1.5rem;
+  }
+
+  .flex-container {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .card-container {
+    flex-direction: column;
+  }
+
+  .image-container {
+    flex: 1 0 30%;
+  }
+
+  .card-info {
+    flex: 1 0 70%;
+  }
+
+  /* === (Footer-mobil) === */
+
+  h3 {
+    font-size: 1rem;
+  }
+
+  footer {
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0px 20px;
+  }
+
+  .footer-flex {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    width: 80%;
+  }
+
+  .rights {
+    position: absolute;
+    bottom: 12px;
+    left: 30px;
+    gap: 50px;
+  }
+
+  .rights p {
+    font-size: 0.5rem;
+  }
+
+  .footer-list {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding: 0;
+  }
+
+  .footer-menu {
+    align-items: center;
+    justify-content: center;
+  }
+}

@@ -1,0 +1,405 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #0d020d;
+  font-family: "Revalia", sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: white;
+  height: 100vh;
+  scroll-behavior: smooth;
+}
+
+p {
+  font-family: "Montserrat", serif;
+  margin: 0;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+}
+
+button {
+  padding: 20px 40px;
+  border: 6px solid #73196d;
+  border-radius: 20px;
+  color: white;
+  background-color: #f23da0;
+  transition: background-color 0.5s;
+  font-family: sans-serif;
+}
+
+a:hover,
+a:focus {
+  cursor: pointer;
+  color: #f2884b;
+}
+
+.button {
+  padding: 20px 40px;
+  border: 6px solid #73196d;
+  border-radius: 20px;
+  color: white;
+  background-color: #f23da0;
+  transition: background-color 0.5s;
+  font-family: sans-serif;
+  font-size: 0.8rem;
+}
+
+.button:hover,
+.button:focus {
+  cursor: pointer;
+  background-color: #f2884b;
+  color: white;
+}
+
+button:hover,
+button:focus {
+  cursor: pointer;
+  background-color: #f2884b;
+  color: white;
+}
+
+.nav-link.active {
+  border-bottom: 2px solid #f2884b;
+}
+
+.pink {
+  color: #f23da0;
+}
+
+.opacity {
+  opacity: 0.7;
+}
+
+nav,
+.nav-list,
+.main-container,
+.main-content,
+.hero-content,
+.main-buttons,
+.newsletter,
+.newsletter-card,
+.image-section,
+footer,
+.footer-flex,
+.rights {
+  display: flex;
+}
+
+.main-content,
+.newsletter,
+.newsletter-card,
+footer,
+.footer-flex,
+.rights {
+  justify-content: center;
+  align-items: center;
+}
+
+/* === (Header) === */
+
+h1 {
+  border-bottom: 6px solid #f2884b;
+  border-radius: 40px;
+}
+
+nav {
+  justify-content: space-between;
+  gap: 20px;
+  align-items: center;
+  padding: 20px 40px;
+}
+
+.nav-list {
+  gap: 20px;
+  font-size: 0.8rem;
+  padding: 10px;
+  border: 6px solid #73196d;
+  border-radius: 40px;
+}
+
+/* === (Main) === */
+
+h2 {
+  font-size: 2.2rem;
+  margin: 0;
+}
+
+.h2-hero {
+  max-width: 430px;
+}
+
+.main-container {
+  padding: 0px 60px;
+  gap: 50px;
+}
+
+.main-content {
+  flex-direction: column;
+  flex: 1 0 40%;
+}
+
+.main-content-2 {
+  flex: 1 0 60%;
+}
+
+.main-img {
+  max-width: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  box-shadow: #73196d 0px 54px 55px;
+}
+
+.hero-content {
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.main-buttons {
+  align-items: center;
+  gap: 20px;
+}
+
+.newsletter {
+  height: 50vh;
+  padding: 100px 0px;
+}
+
+.newsletter-card {
+  flex-direction: column;
+  gap: 20px;
+  max-width: 600px;
+  position: relative;
+  z-index: 15;
+}
+
+.image-section {
+  background-color: #2a1a40;
+  align-items: center;
+  justify-content: space-around;
+  padding: 50px;
+  background-image: url(/images/wawes.jpg);
+  background-position: top;
+  height: 50vh;
+}
+
+.image-div {
+  width: 100%;
+}
+
+.img-footer {
+  border-radius: 50%;
+  margin-top: 20px;
+  width: 100%;
+  height: auto;
+}
+
+.margin-img {
+  margin-bottom: 200px;
+}
+
+/* === (Footer) === */
+
+footer {
+  position: relative;
+  height: 50vh;
+  flex-direction: column;
+}
+
+.footer-flex {
+  gap: 150px;
+  width: 80%;
+  padding: 40px;
+  border-radius: 40px;
+  border: 6px solid #73196d;
+}
+
+.rights {
+  gap: 150px;
+  position: absolute;
+  bottom: 0;
+}
+
+/* ===================
+===(nettbrett) ================================================================== */
+
+@media (min-width: 760px) and (max-width: 1024px) {
+  body {
+    font-size: 0.9rem;
+  }
+
+  .button,
+  button {
+    padding: 10px 20px;
+  }
+
+  h2 {
+    font-size: 1.8rem;
+    margin: 0;
+  }
+
+  /* === (Main-nettbrett) === */
+
+  .newsletter {
+    padding: 40px;
+  }
+
+  .newsletter-card {
+    max-width: 450px;
+  }
+
+  /* === (Footer-nettbrett) === */
+
+  .footer-flex {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 15px;
+    width: 80%;
+    padding: 40px;
+  }
+}
+
+/* =======================
+====(Mobil)========================================================================== */
+
+@media (max-width: 759px) {
+  body {
+    font-size: 0.9rem;
+  }
+
+  .button,
+  button {
+    padding: 10px 20px;
+  }
+
+  p,
+  .nav-list,
+  .footer-list {
+    font-size: 0.8rem;
+  }
+
+  /* === (Header-mobil) === */
+
+  nav {
+    flex-direction: column;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+    text-align: center;
+  }
+
+  /* === (Main-mobil) === */
+
+  h2 {
+    font-size: 1.4rem;
+    margin: 0;
+  }
+
+  .main-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    gap: 60px;
+  }
+
+  .main-content {
+    order: 1;
+    flex: 1 0 50%;
+  }
+
+  .main-content-2 {
+    flex: 1 0 50%;
+  }
+
+  .main-img {
+    order: 0;
+    max-width: 100%;
+  }
+
+  .hero-content {
+    align-items: center;
+    text-align: center;
+  }
+
+  .newsletter {
+    padding: 40px;
+    height: auto;
+    margin: 0;
+  }
+
+  .newsletter-card {
+    text-align: center;
+    margin: 0;
+  }
+
+  .newsletter-card p {
+    padding: 0px 40px;
+  }
+
+  .newsletter-form button {
+    margin-top: 20px;
+  }
+
+  .image-section {
+    padding: 0;
+    width: 100%;
+  }
+
+  /* === (Footer-mobil) === */
+
+  h3 {
+    font-size: 1rem;
+  }
+
+  footer {
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0px 20px;
+  }
+
+  .footer-flex {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    width: 80%;
+  }
+
+  .rights {
+    position: absolute;
+    bottom: 12px;
+    left: 30px;
+    gap: 50px;
+  }
+
+  .rights p {
+    font-size: 0.5rem;
+  }
+
+  .footer-list {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding: 0;
+  }
+
+  .footer-menu {
+    align-items: center;
+    justify-content: center;
+  }
+}
